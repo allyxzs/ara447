@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="656" viewBox="0 0 820 656" font-family="Georgia, 'Times New Roman', serif">
+<rect width="820" height="656" fill="#f4ead2"/>
+<rect x="6" y="6" width="808" height="644" fill="none" stroke="#8a6d2f" stroke-width="2"/>
+<rect x="12" y="12" width="796" height="632" fill="none" stroke="#c9ab63" stroke-width="1"/>
+<text x="410" y="42" text-anchor="middle" font-size="21" fill="#3a2c14" letter-spacing="2">ARA 447 PONTEIRO</text>
+<text x="410" y="66" text-anchor="middle" font-size="13" fill="#6b5527">achados da demonstração por tipo — 25 achados em 5 arquivos, risco 100/100</text>
+<text x="288" y="106" text-anchor="end" font-size="13" fill="#3a2c14">unsafe-sem-justificativa</text>
+<rect x="300" y="92" width="450" height="17" rx="3" fill="#a63a2e"/>
+<text x="758" y="106" font-size="13" fill="#3a2c14">4</text>
+<text x="288" y="132" text-anchor="end" font-size="13" fill="#3a2c14">deref-sem-checagem</text>
+<rect x="300" y="118" width="225" height="17" rx="3" fill="#c07f2a"/>
+<text x="533" y="132" font-size="13" fill="#3a2c14">2</text>
+<text x="288" y="158" text-anchor="end" font-size="13" fill="#3a2c14">ponteiro-cru</text>
+<rect x="300" y="144" width="225" height="17" rx="3" fill="#a63a2e"/>
+<text x="533" y="158" font-size="13" fill="#3a2c14">2</text>
+<text x="288" y="184" text-anchor="end" font-size="13" fill="#3a2c14">alocacao-sem-checagem</text>
+<rect x="300" y="170" width="112" height="17" rx="3" fill="#c07f2a"/>
+<text x="420" y="184" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="210" text-anchor="end" font-size="13" fill="#3a2c14">aritmetica-ponteiro</text>
+<rect x="300" y="196" width="112" height="17" rx="3" fill="#5d7a52"/>
+<text x="420" y="210" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="236" text-anchor="end" font-size="13" fill="#3a2c14">bloco-unsafe-documentado</text>
+<rect x="300" y="222" width="112" height="17" rx="3" fill="#c07f2a"/>
+<text x="420" y="236" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="262" text-anchor="end" font-size="13" fill="#3a2c14">cast-estilo-c</text>
+<rect x="300" y="248" width="112" height="17" rx="3" fill="#c07f2a"/>
+<text x="420" y="262" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="288" text-anchor="end" font-size="13" fill="#3a2c14">const-cast</text>
+<rect x="300" y="274" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="288" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="314" text-anchor="end" font-size="13" fill="#3a2c14">copia-sem-tamanho-conferido</text>
+<rect x="300" y="300" width="112" height="17" rx="3" fill="#c07f2a"/>
+<text x="420" y="314" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="340" text-anchor="end" font-size="13" fill="#3a2c14">ffi-documentada</text>
+<rect x="300" y="326" width="112" height="17" rx="3" fill="#5d7a52"/>
+<text x="420" y="340" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="366" text-anchor="end" font-size="13" fill="#3a2c14">ffi-sem-fronteira</text>
+<rect x="300" y="352" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="366" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="392" text-anchor="end" font-size="13" fill="#3a2c14">formato-vulneravel</text>
+<rect x="300" y="378" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="392" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="418" text-anchor="end" font-size="13" fill="#3a2c14">funcao-perigosa</text>
+<rect x="300" y="404" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="418" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="444" text-anchor="end" font-size="13" fill="#3a2c14">inteiro-para-ponteiro</text>
+<rect x="300" y="430" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="444" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="470" text-anchor="end" font-size="13" fill="#3a2c14">operacao-crua</text>
+<rect x="300" y="456" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="470" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="496" text-anchor="end" font-size="13" fill="#3a2c14">reinterpret-cast</text>
+<rect x="300" y="482" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="496" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="522" text-anchor="end" font-size="13" fill="#3a2c14">retorno-endereco-local</text>
+<rect x="300" y="508" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="522" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="548" text-anchor="end" font-size="13" fill="#3a2c14">static-mut</text>
+<rect x="300" y="534" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="548" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="574" text-anchor="end" font-size="13" fill="#3a2c14">transmute</text>
+<rect x="300" y="560" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="574" font-size="13" fill="#3a2c14">1</text>
+<text x="288" y="600" text-anchor="end" font-size="13" fill="#3a2c14">uso-apos-free</text>
+<rect x="300" y="586" width="112" height="17" rx="3" fill="#a63a2e"/>
+<text x="420" y="600" font-size="13" fill="#3a2c14">1</text>
+<text x="410" y="636" text-anchor="middle" font-size="12" fill="#6b5527">vermelho = alta · ocre = média · verde = baixa — heurística de leitura, sem compilar nada</text>
+</svg>

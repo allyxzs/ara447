@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="280" viewBox="0 0 240 280" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <radialGradient id="latao" cx="38%" cy="30%">
+      <stop offset="0%" stop-color="#e8cf8f"/>
+      <stop offset="55%" stop-color="#c9a44e"/>
+      <stop offset="100%" stop-color="#8a6d2f"/>
+    </radialGradient>
+    <radialGradient id="mostrador" cx="45%" cy="40%">
+      <stop offset="0%" stop-color="#fdf6e0"/>
+      <stop offset="100%" stop-color="#e6d5a8"/>
+    </radialGradient>
+  </defs>
+  <circle cx="120" cy="26" r="17" fill="none" stroke="url(#latao)" stroke-width="7"/>
+  <rect x="105" y="41" width="30" height="18" rx="4" fill="url(#latao)" stroke="#5e4a1e"/>
+  <path d="M112 41v18M120 41v18M128 41v18" stroke="#5e4a1e" stroke-width="1.6"/>
+  <circle cx="120" cy="168" r="108" fill="url(#latao)" stroke="#5e4a1e" stroke-width="2"/>
+  <circle cx="120" cy="168" r="96" fill="url(#mostrador)" stroke="#8a6d2f" stroke-width="1.6"/>
+  <g fill="#c9a44e" stroke="#5e4a1e" stroke-width="1.4">
+    <polygon points="72,96 78,108 90,104 90,117 102,120 94,130 102,140 90,143 90,156 78,152 72,164 66,152 54,156 54,143 42,140 50,130 42,120 54,117 54,104 66,108"/>
+    <polygon points="172,196 177,206 188,203 187,214 198,217 191,225 198,233 187,236 188,247 177,244 172,254 167,244 156,247 157,236 146,233 153,225 146,217 157,214 156,203 167,206"/>
+  </g>
+  <circle cx="72" cy="130" r="17" fill="#e9dcba" stroke="#5e4a1e"/>
+  <circle cx="172" cy="225" r="14" fill="#e9dcba" stroke="#5e4a1e"/>
+  <text x="120" y="96" text-anchor="middle" font-size="19" fill="#3a2c14">XII</text>
+  <text x="204" y="175" text-anchor="middle" font-size="17" fill="#3a2c14">III</text>
+  <text x="120" y="252" text-anchor="middle" font-size="17" fill="#3a2c14">VI</text>
+  <text x="37" y="175" text-anchor="middle" font-size="17" fill="#3a2c14">IX</text>
+  <path d="M120 168 L113 126 L120 110 L127 126 Z" fill="#2e2410"/>
+  <path d="M120 180 L116 92 L120 74 L124 92 Z" fill="#2e2410" transform="rotate(118 120 168)"/>
+  <line x1="120" y1="192" x2="120" y2="82" stroke="#a63a2e" stroke-width="2" transform="rotate(-52 120 168)"/>
+  <circle cx="120" cy="168" r="7" fill="url(#latao)" stroke="#4a3a1c" stroke-width="1.6"/>
+  <text x="120" y="208" text-anchor="middle" font-size="11" letter-spacing="3" fill="#6b5527">PONTEIRO</text>
+</svg>
